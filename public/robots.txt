@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://electric-center.netlify.app/sitemap.xml

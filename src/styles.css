@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-carbon font-sans text-white antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(212, 160, 23, 0.16), transparent 28%),
+      radial-gradient(circle at bottom right, rgba(23, 57, 101, 0.35), transparent 30%),
+      linear-gradient(180deg, #07111f 0%, #091525 48%, #06111e 100%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-white;
+  }
+
+  p {
+    @apply text-mist leading-7;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2;
+  }
+
+  ::selection {
+    background: rgba(212, 160, 23, 0.22);
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-space {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .card-panel {
+    @apply rounded-[28px] border border-line bg-panel shadow-glow;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-gold/20 bg-gold/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.24em] text-gold;
+  }
+
+  .input-dark {
+    @apply rounded-2xl border border-line bg-carbon/80 px-4 py-3 text-sm text-white placeholder:text-mist/60;
+  }
+
+  .chip-dark {
+    @apply rounded-full border border-line bg-midnight px-4 py-2 text-sm font-semibold text-mist transition hover:border-gold/40 hover:text-white;
+  }
+}

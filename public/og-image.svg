@@ -1,0 +1,8 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F2747"/>
+  <circle cx="910" cy="110" r="220" fill="#D4A017" fill-opacity="0.18"/>
+  <circle cx="220" cy="560" r="260" fill="#D4A017" fill-opacity="0.12"/>
+  <path d="M692 124L518 359H635L588 534L762 299H644L692 124Z" fill="#D4A017"/>
+  <text x="100" y="250" fill="white" font-size="72" font-family="Sora, Arial, sans-serif" font-weight="700">Electric Center</text>
+  <text x="100" y="330" fill="#E5E7EB" font-size="36" font-family="Manrope, Arial, sans-serif">Powering Infrastructure. Delivering Trust Since 1989.</text>
+</svg>
